@@ -57,8 +57,13 @@
     ],
     "visual_pages": [
       1,
-      6
+      2,
+      6,
+      7
     ],
-    "note": "581\u2013780 output truncated; figures still require visual inspection. Main algorithm sections and conclusions read, complete supporting-paper claim withheld."
+    "note": "581\u2013780 output truncated; figures still require visual inspection. Main algorithm sections and conclusions read, complete supporting-paper claim withheld.",
+    "status": "main_prose_equations_references_read_figures_visually_resolved",
+    "remaining_main_prose": [],
+    "coverage_note": "Author text1\u2013580 and850\u2013976 read; remaining581\u2013849 are figure4 captions/figure5 tree labels, read captions581\u2013619 and visually inspected pages6/7. Figure2 full tree visually inspectedpage2. Dense tree labels are not an independent taxonomic audit."
   }
 }

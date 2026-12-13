@@ -1,0 +1,13 @@
+{
+  "eligible_pairs": 2188,
+  "excluded_queries": 255,
+  "official_test_queries": 2443,
+  "species": 499,
+  "selection": "identifier hashes and coordinate availability only, no fit/scoring",
+  "files": {
+    "inputs/cases.json": "c229d6720245669761c30c0805d3e9fe6de3a3039951e4517ffb8ca4082ede43",
+    "inputs/excluded.json": "5d7dbe16943b505a4235f86b90fc475e706fbb1d37a4aebe5c783f34efde97fb",
+    "PROTOCOL.md": "0b5ba98a6e38be15df3272289ae8c50eb36b901d97b031e7f5271ce70b7efbf7",
+    "analysis/prepare_cases.py": "25428dd7e4ec2bba5dde8dad14dacf2d0b81ed9444f8916b5504d9478b2bcde8"
+  }
+}
