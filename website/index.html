@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Inspect robust pose alignment on real Birdsnap landmark annotations, with saved results and honest controls."
+    />
+    <title>Pose Pair — a landmark review desk</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#desk">Skip to pair review</a>
+    <header>
+      <a class="brand" href="#">Pose Pair <span aria-hidden="true">↗</span></a>
+      <nav aria-label="Main">
+        <a href="#desk">Review a pair</a><a href="#findings">Findings</a
+        ><a href="https://github.com/Harsh23Kashyap/pose-pair">Repository</a>
+      </nav>
+      <button id="theme" aria-label="Switch to dark theme">Dark</button>
+    </header>
+    <main id="ui-content">
+      <section class="intro">
+        <p class="eyebrow">
+          An exemplar-alignment study · Peter Belhumeur’s work
+        </p>
+        <h1>When a part moves,<br />what should the fit trust?</h1>
+        <div class="opening">
+          <p>
+            Compare real bird-part annotations under deliberately shifted
+            coordinates. The trimmed fit helped against ordinary fitting, but
+            <strong>did not beat Huber on mean error.</strong>
+          </p>
+          <a class="action" href="#desk"
+            >Inspect the recorded geometry <span aria-hidden="true">↓</span></a
+          >
+        </div>
+        <p class="scope">
+          2,188 pairs · 499 species · No photographs or live identification
+        </p>
+      </section>
+      <section id="desk" aria-labelledby="desk-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">The annotation desk</p>
+            <h2 id="desk-title">Compare the fit, part by part.</h2>
+          </div>
+          <button id="font" aria-pressed="false">Larger text</button>
+        </div>
+        <p id="status" role="status">Loading study index…</p>
+        <div id="app" hidden>
+          <div class="filters">
+            <label>Species<select id="species"></select></label
+            ><label>Recorded pair<select id="pair"></select></label>
+            <fieldset id="conditions">
+              <legend>Authored shifted fit points</legend>
+              <label
+                ><input type="radio" name="condition" value="0" />None</label
+              ><label
+                ><input type="radio" name="condition" value="1" />One</label
+              ><label
+                ><input
+                  type="radio"
+                  name="condition"
+                  value="2"
+                  checked
+                />Two</label
+              >
+            </fieldset>
+          </div>
+          <div id="case-body" hidden>
+            <div class="context">
+              <div>
+                <p id="meta" class="eyebrow"></p>
+                <h3 id="case-title"></h3>
+              </div>
+              <button id="notes">Review notes</button>
+            </div>
+            <fieldset class="methods">
+              <legend>Fitting method</legend>
+              <label
+                ><input
+                  type="radio"
+                  name="method"
+                  value="ordinary"
+                />Ordinary</label
+              ><label
+                ><input type="radio" name="method" value="huber" />Huber
+                control</label
+              ><label
+                ><input
+                  type="radio"
+                  name="method"
+                  value="trimmed"
+                  checked
+                />Trimmed candidate</label
+              >
+            </fieldset>
+            <div class="figure-head">
+              <p id="verdict" role="status"></p>
+              <div>
+                <button id="play">Play alignment</button
+                ><button id="next">Next stage</button>
+              </div>
+            </div>
+            <figure>
+              <svg
+                id="geometry"
+                viewBox="0 0 900 420"
+                role="img"
+                aria-labelledby="geometry-title geometry-desc"
+              >
+                <title id="geometry-title">Recorded part geometry</title>
+                <desc id="geometry-desc">
+                  Source and target annotation constellations. Withheld parts do
+                  not participate in fitting; authored shifted parts are marked
+                  separately.
+                </desc>
+                <g id="drawing"></g>
+              </svg>
+              <figcaption id="stage" aria-live="polite"></figcaption>
+            </figure>
+            <p class="legend">
+              <span>● Target annotation</span
+              ><span class="copper">◆ Model projection</span
+              ><span>□ Withheld from fit</span><span>× Authored shift</span>
+            </p>
+            <div class="readout">
+              <div>
+                <p class="eyebrow">Held-out mean squared error</p>
+                <strong id="error"></strong>
+                <p>Squared target-box diagonals; lower is better.</p>
+              </div>
+              <div>
+                <label>Inspect part<select id="part"></select></label>
+                <p id="part-info"></p>
+              </div>
+            </div>
+            <div class="comparison">
+              <h3>Same pair. Three fits.</h3>
+              <div id="pair-chart"></div>
+              <p id="contrast"></p>
+            </div>
+            <details>
+              <summary>Exact coordinates, predictions and errors</summary>
+              <div
+                class="table-wrap"
+                tabindex="0"
+                role="region"
+                aria-label="Part correspondence table"
+              >
+                <table>
+                  <caption>
+                    Clean target coordinates and saved predictions; normalized
+                    by bounding-box diagonal.
+                  </caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Part</th>
+                      <th scope="col">Role</th>
+                      <th scope="col">Prediction x, y</th>
+                      <th scope="col">Squared error</th>
+                    </tr>
+                  </thead>
+                  <tbody id="parts-table"></tbody>
+                </table>
+              </div>
+            </details>
+            <div class="export-row">
+              <button id="export">Export pair and review</button>
+              <p id="export-status" role="status"></p>
+            </div>
+            <p class="boundary">
+              These are real annotations with authored coordinate errors. This
+              review does not establish species-recognition accuracy or improved
+              human learning.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="findings">
+        <p class="eyebrow">The whole cohort</p>
+        <h2>A useful stress test.<br />A limit to the improvement.</h2>
+        <p>
+          Under two shifted fit points, the candidate’s mean error was slightly
+          higher than Huber’s. The uncertainty interval includes zero.
+        </p>
+        <div class="primary">
+          <strong>+0.00022003</strong>
+          <p>
+            Trimmed minus Huber mean error<br />95% species-cluster interval:
+            −0.00130406 to +0.00197293
+          </p>
+        </div>
+        <div id="cohort-chart"></div>
+        <p>
+          The candidate also made clean-case mean error worse than both
+          controls. A better median or more individual wins does not replace the
+          registered mean endpoint.
+        </p>
+        <details>
+          <summary>Study design and complete results</summary>
+          <p>
+            2,188 eligible test/exemplar pairs across 499 species; 255 of 2,443
+            official test queries excluded by the predefined part-availability
+            rule. Pairs and two withheld parts were selected by hashes before
+            fitting. All methods share the same available coordinates.
+          </p>
+          <p>
+            Ordinary similarity fitting, fixed Huber IRLS and exhaustive trimmed
+            fitting are compared under zero, one and two authored coordinate
+            shifts. A shift is half a target bounding-box diagonal. This is not
+            a measured detector-error distribution.
+          </p>
+          <p>
+            Independent scalar reconstruction checked 19,692 method-condition
+            records and 247,029 hypotheses. A full fresh execution reproduced
+            2,189 complete files byte for byte. No parameters were tuned after
+            scoring.
+          </p>
+          <div id="totals" class="table-wrap"></div>
+        </details>
+        <details>
+          <summary>Where this extends the papers</summary>
+          <p>
+            Birdsnap (Berg and colleagues, CVPR 2014) illustrates discriminative
+            field marks. Its supporting paper,
+            <em>How Do You Tell a Blackbird from a Crow?</em> (Berg and
+            Belhumeur, ICCV 2013), uses a pose-alignment score when choosing
+            comparable example images.
+          </p>
+          <p>
+            This study extends that pose-comparison step with robustness tests.
+            It uses same-species landmark pairs and bounding-box normalization.
+            It does not reproduce POOF image features, learned ellipse regions,
+            the complete F+G+H exemplar score, ecological priors or the species
+            classifier.
+          </p>
+          <p>
+            <a
+              href="https://www.cv-foundation.org/openaccess/content_cvpr_2014/papers/Berg_Birdsnap_Large-scale_Fine-grained_2014_CVPR_paper.pdf"
+              >Birdsnap paper</a
+            >
+            ·
+            <a href="https://www.cs.columbia.edu/~tberg/papers/diffs-iccv13.pdf"
+              >Supporting paper</a
+            >
+            ·
+            <a
+              href="https://github.com/Harsh23Kashyap/pose-pair/blob/main/PROTOCOL.md"
+              >Protocol and saved evidence</a
+            >
+          </p>
+        </details>
+        <details>
+          <summary>Limits and next questions</summary>
+          <p>
+            Natural nonrigid poses, missing parts and repeated exemplars limit
+            transfer. No photographs were republished. These diagrams are
+            annotation geometry, not inferred anatomy. A practical next study
+            would evaluate natural detector outputs and whether reviewed
+            examples help people distinguish species; neither outcome has been
+            tested here.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      Harsh Kashyap · independent study
+      <a href="https://github.com/Harsh23Kashyap/pose-pair"
+        >Code and evidence ↗</a
+      >
+    </footer>
+    <dialog id="note-dialog">
+      <form method="dialog">
+        <h2>Review this pair</h2>
+        <p id="note-key"></p>
+        <label>Your notes<textarea id="note-text" rows="5"></textarea></label>
+        <p>Stored in this browser only and included in your export.</p>
+        <div class="dialog-actions">
+          <button value="cancel">Cancel</button
+          ><button id="save" value="save">Save notes</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>
