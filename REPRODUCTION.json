@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "complete_files_byte_equal": 2189,
+  "case_files": 2188,
+  "scope": "full fixed cohort,all3conditions,all3methods",
+  "excluded_from_byte_comparison": [
+    "independent-check.json",
+    "summary.json"
+  ]
+}

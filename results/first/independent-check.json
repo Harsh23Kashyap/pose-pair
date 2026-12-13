@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "cases": 2188,
+  "method_condition_records": 19692,
+  "independently_enumerated_hypotheses": 247029,
+  "coefficient_relative_tolerance": 1e-08,
+  "imports_execution_kernel": false
+}

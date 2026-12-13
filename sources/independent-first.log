@@ -1,0 +1,9 @@
+Checked 250
+Checked 500
+Checked 750
+Checked 1000
+Checked 1250
+Checked 1500
+Checked 1750
+Checked 2000
+{'status': 'passed', 'cases': 2188, 'method_condition_records': 19692, 'independently_enumerated_hypotheses': 247029, 'coefficient_relative_tolerance': 1e-08, 'imports_execution_kernel': False}
