@@ -1,0 +1,7 @@
+{
+  "url": "https://huggingface.co/datasets/HuggingFaceM4/Birdsnap/resolve/9c23c22400cac4de68ad9c7ce3c743a501c4ed09/annotations.tar.gz",
+  "revision": "9c23c22400cac4de68ad9c7ce3c743a501c4ed09",
+  "bytes": 5405232,
+  "sha256": "0274ecaa3630c3ff0cac3d304befa1d25f54b5e11ba5f6a8b814502ec68395ef",
+  "use": "local source inspection only; no dataset licensing assumption"
+}

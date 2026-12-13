@@ -1,0 +1,1536 @@
+{
+  "_id": "62bda78101dc22b4d224a9a8",
+  "id": "HuggingFaceM4/Birdsnap",
+  "author": "HuggingFaceM4",
+  "sha": "9c23c22400cac4de68ad9c7ce3c743a501c4ed09",
+  "lastModified": "2022-07-04T14:51:05.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "region:us"
+  ],
+  "citation": "@inproceedings{berg-birdsnap-cvpr2014,\nauthor = {Thomas Berg and Jiongxin Liu and Seung Woo Lee and Michelle L. Alexander and David W. Jacobs and Peter N. Belhumeur},\ntitle = {Birdsnap: Large-scale Fine-grained Visual Categorization of Birds},\nbooktitle = {Proc. Conf. Computer Vision and Pattern Recognition (CVPR)},\nmonth = {June},\nyear = {2014}\n}",
+  "description": "Birdsnap dataset contains 49,829 images of 500 of the most common species of North American birds. There are between 69 and 100 images per species, with most species having 100. Each image is labeled with a bounding box and the location of 17 parts. Some images are also labeled as male or female, immature or adult, and breeding or nonbreeding plumage.",
+  "downloads": 898,
+  "likes": 2,
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "Birdsnap.py"
+    },
+    {
+      "rfilename": "annotations.tar.gz"
+    },
+    {
+      "rfilename": "images.txt"
+    },
+    {
+      "rfilename": "images/Acadian_Flycatcher.tar"
+    },
+    {
+      "rfilename": "images/Acorn_Woodpecker.tar"
+    },
+    {
+      "rfilename": "images/Alder_Flycatcher.tar"
+    },
+    {
+      "rfilename": "images/Allens_Hummingbird.tar"
+    },
+    {
+      "rfilename": "images/Altamira_Oriole.tar"
+    },
+    {
+      "rfilename": "images/American_Avocet.tar"
+    },
+    {
+      "rfilename": "images/American_Bittern.tar"
+    },
+    {
+      "rfilename": "images/American_Black_Duck.tar"
+    },
+    {
+      "rfilename": "images/American_Coot.tar"
+    },
+    {
+      "rfilename": "images/American_Crow.tar"
+    },
+    {
+      "rfilename": "images/American_Dipper.tar"
+    },
+    {
+      "rfilename": "images/American_Golden_Plover.tar"
+    },
+    {
+      "rfilename": "images/American_Goldfinch.tar"
+    },
+    {
+      "rfilename": "images/American_Kestrel.tar"
+    },
+    {
+      "rfilename": "images/American_Oystercatcher.tar"
+    },
+    {
+      "rfilename": "images/American_Pipit.tar"
+    },
+    {
+      "rfilename": "images/American_Redstart.tar"
+    },
+    {
+      "rfilename": "images/American_Robin.tar"
+    },
+    {
+      "rfilename": "images/American_Three_toed_Woodpecker.tar"
+    },
+    {
+      "rfilename": "images/American_Tree_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/American_White_Pelican.tar"
+    },
+    {
+      "rfilename": "images/American_Wigeon.tar"
+    },
+    {
+      "rfilename": "images/American_Woodcock.tar"
+    },
+    {
+      "rfilename": "images/Anhinga.tar"
+    },
+    {
+      "rfilename": "images/Annas_Hummingbird.tar"
+    },
+    {
+      "rfilename": "images/Arctic_Tern.tar"
+    },
+    {
+      "rfilename": "images/Ash_throated_Flycatcher.tar"
+    },
+    {
+      "rfilename": "images/Audubons_Oriole.tar"
+    },
+    {
+      "rfilename": "images/Bairds_Sandpiper.tar"
+    },
+    {
+      "rfilename": "images/Bald_Eagle.tar"
+    },
+    {
+      "rfilename": "images/Baltimore_Oriole.tar"
+    },
+    {
+      "rfilename": "images/Band_tailed_Pigeon.tar"
+    },
+    {
+      "rfilename": "images/Barn_Swallow.tar"
+    },
+    {
+      "rfilename": "images/Barred_Owl.tar"
+    },
+    {
+      "rfilename": "images/Barrows_Goldeneye.tar"
+    },
+    {
+      "rfilename": "images/Bay_breasted_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Bells_Vireo.tar"
+    },
+    {
+      "rfilename": "images/Belted_Kingfisher.tar"
+    },
+    {
+      "rfilename": "images/Bewicks_Wren.tar"
+    },
+    {
+      "rfilename": "images/Black_Guillemot.tar"
+    },
+    {
+      "rfilename": "images/Black_Oystercatcher.tar"
+    },
+    {
+      "rfilename": "images/Black_Phoebe.tar"
+    },
+    {
+      "rfilename": "images/Black_Rosy_Finch.tar"
+    },
+    {
+      "rfilename": "images/Black_Scoter.tar"
+    },
+    {
+      "rfilename": "images/Black_Skimmer.tar"
+    },
+    {
+      "rfilename": "images/Black_Tern.tar"
+    },
+    {
+      "rfilename": "images/Black_Turnstone.tar"
+    },
+    {
+      "rfilename": "images/Black_Vulture.tar"
+    },
+    {
+      "rfilename": "images/Black_and_white_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Black_backed_Woodpecker.tar"
+    },
+    {
+      "rfilename": "images/Black_bellied_Plover.tar"
+    },
+    {
+      "rfilename": "images/Black_billed_Cuckoo.tar"
+    },
+    {
+      "rfilename": "images/Black_billed_Magpie.tar"
+    },
+    {
+      "rfilename": "images/Black_capped_Chickadee.tar"
+    },
+    {
+      "rfilename": "images/Black_chinned_Hummingbird.tar"
+    },
+    {
+      "rfilename": "images/Black_chinned_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Black_crested_Titmouse.tar"
+    },
+    {
+      "rfilename": "images/Black_crowned_Night_Heron.tar"
+    },
+    {
+      "rfilename": "images/Black_headed_Grosbeak.tar"
+    },
+    {
+      "rfilename": "images/Black_legged_Kittiwake.tar"
+    },
+    {
+      "rfilename": "images/Black_necked_Stilt.tar"
+    },
+    {
+      "rfilename": "images/Black_throated_Blue_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Black_throated_Gray_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Black_throated_Green_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Black_throated_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Blackburnian_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Blackpoll_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Blue_Grosbeak.tar"
+    },
+    {
+      "rfilename": "images/Blue_Jay.tar"
+    },
+    {
+      "rfilename": "images/Blue_gray_Gnatcatcher.tar"
+    },
+    {
+      "rfilename": "images/Blue_headed_Vireo.tar"
+    },
+    {
+      "rfilename": "images/Blue_winged_Teal.tar"
+    },
+    {
+      "rfilename": "images/Blue_winged_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Boat_tailed_Grackle.tar"
+    },
+    {
+      "rfilename": "images/Bobolink.tar"
+    },
+    {
+      "rfilename": "images/Bohemian_Waxwing.tar"
+    },
+    {
+      "rfilename": "images/Bonapartes_Gull.tar"
+    },
+    {
+      "rfilename": "images/Boreal_Chickadee.tar"
+    },
+    {
+      "rfilename": "images/Brandts_Cormorant.tar"
+    },
+    {
+      "rfilename": "images/Brant.tar"
+    },
+    {
+      "rfilename": "images/Brewers_Blackbird.tar"
+    },
+    {
+      "rfilename": "images/Brewers_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Bridled_Titmouse.tar"
+    },
+    {
+      "rfilename": "images/Broad_billed_Hummingbird.tar"
+    },
+    {
+      "rfilename": "images/Broad_tailed_Hummingbird.tar"
+    },
+    {
+      "rfilename": "images/Broad_winged_Hawk.tar"
+    },
+    {
+      "rfilename": "images/Bronzed_Cowbird.tar"
+    },
+    {
+      "rfilename": "images/Brown_Creeper.tar"
+    },
+    {
+      "rfilename": "images/Brown_Pelican.tar"
+    },
+    {
+      "rfilename": "images/Brown_Thrasher.tar"
+    },
+    {
+      "rfilename": "images/Brown_capped_Rosy_Finch.tar"
+    },
+    {
+      "rfilename": "images/Brown_crested_Flycatcher.tar"
+    },
+    {
+      "rfilename": "images/Brown_headed_Cowbird.tar"
+    },
+    {
+      "rfilename": "images/Brown_headed_Nuthatch.tar"
+    },
+    {
+      "rfilename": "images/Bufflehead.tar"
+    },
+    {
+      "rfilename": "images/Bullocks_Oriole.tar"
+    },
+    {
+      "rfilename": "images/Burrowing_Owl.tar"
+    },
+    {
+      "rfilename": "images/Bushtit.tar"
+    },
+    {
+      "rfilename": "images/Cackling_Goose.tar"
+    },
+    {
+      "rfilename": "images/Cactus_Wren.tar"
+    },
+    {
+      "rfilename": "images/California_Gull.tar"
+    },
+    {
+      "rfilename": "images/California_Quail.tar"
+    },
+    {
+      "rfilename": "images/California_Thrasher.tar"
+    },
+    {
+      "rfilename": "images/California_Towhee.tar"
+    },
+    {
+      "rfilename": "images/Calliope_Hummingbird.tar"
+    },
+    {
+      "rfilename": "images/Canada_Goose.tar"
+    },
+    {
+      "rfilename": "images/Canada_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Canvasback.tar"
+    },
+    {
+      "rfilename": "images/Canyon_Towhee.tar"
+    },
+    {
+      "rfilename": "images/Canyon_Wren.tar"
+    },
+    {
+      "rfilename": "images/Cape_May_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Carolina_Chickadee.tar"
+    },
+    {
+      "rfilename": "images/Carolina_Wren.tar"
+    },
+    {
+      "rfilename": "images/Caspian_Tern.tar"
+    },
+    {
+      "rfilename": "images/Cassins_Finch.tar"
+    },
+    {
+      "rfilename": "images/Cassins_Kingbird.tar"
+    },
+    {
+      "rfilename": "images/Cassins_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Cassins_Vireo.tar"
+    },
+    {
+      "rfilename": "images/Cattle_Egret.tar"
+    },
+    {
+      "rfilename": "images/Cave_Swallow.tar"
+    },
+    {
+      "rfilename": "images/Cedar_Waxwing.tar"
+    },
+    {
+      "rfilename": "images/Cerulean_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Chestnut_backed_Chickadee.tar"
+    },
+    {
+      "rfilename": "images/Chestnut_collared_Longspur.tar"
+    },
+    {
+      "rfilename": "images/Chestnut_sided_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Chihuahuan_Raven.tar"
+    },
+    {
+      "rfilename": "images/Chimney_Swift.tar"
+    },
+    {
+      "rfilename": "images/Chipping_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Cinnamon_Teal.tar"
+    },
+    {
+      "rfilename": "images/Clapper_Rail.tar"
+    },
+    {
+      "rfilename": "images/Clarks_Grebe.tar"
+    },
+    {
+      "rfilename": "images/Clarks_Nutcracker.tar"
+    },
+    {
+      "rfilename": "images/Clay_colored_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Cliff_Swallow.tar"
+    },
+    {
+      "rfilename": "images/Common_Black_Hawk.tar"
+    },
+    {
+      "rfilename": "images/Common_Eider.tar"
+    },
+    {
+      "rfilename": "images/Common_Gallinule.tar"
+    },
+    {
+      "rfilename": "images/Common_Goldeneye.tar"
+    },
+    {
+      "rfilename": "images/Common_Grackle.tar"
+    },
+    {
+      "rfilename": "images/Common_Ground_Dove.tar"
+    },
+    {
+      "rfilename": "images/Common_Loon.tar"
+    },
+    {
+      "rfilename": "images/Common_Merganser.tar"
+    },
+    {
+      "rfilename": "images/Common_Murre.tar"
+    },
+    {
+      "rfilename": "images/Common_Nighthawk.tar"
+    },
+    {
+      "rfilename": "images/Common_Raven.tar"
+    },
+    {
+      "rfilename": "images/Common_Redpoll.tar"
+    },
+    {
+      "rfilename": "images/Common_Tern.tar"
+    },
+    {
+      "rfilename": "images/Common_Yellowthroat.tar"
+    },
+    {
+      "rfilename": "images/Connecticut_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Coopers_Hawk.tar"
+    },
+    {
+      "rfilename": "images/Cordilleran_Flycatcher.tar"
+    },
+    {
+      "rfilename": "images/Costas_Hummingbird.tar"
+    },
+    {
+      "rfilename": "images/Couchs_Kingbird.tar"
+    },
+    {
+      "rfilename": "images/Crested_Caracara.tar"
+    },
+    {
+      "rfilename": "images/Curve_billed_Thrasher.tar"
+    },
+    {
+      "rfilename": "images/Dark_eyed_Junco.tar"
+    },
+    {
+      "rfilename": "images/Dickcissel.tar"
+    },
+    {
+      "rfilename": "images/Double_crested_Cormorant.tar"
+    },
+    {
+      "rfilename": "images/Downy_Woodpecker.tar"
+    },
+    {
+      "rfilename": "images/Dunlin.tar"
+    },
+    {
+      "rfilename": "images/Dusky_Flycatcher.tar"
+    },
+    {
+      "rfilename": "images/Dusky_Grouse.tar"
+    },
+    {
+      "rfilename": "images/Eared_Grebe.tar"
+    },
+    {
+      "rfilename": "images/Eastern_Bluebird.tar"
+    },
+    {
+      "rfilename": "images/Eastern_Kingbird.tar"
+    },
+    {
+      "rfilename": "images/Eastern_Meadowlark.tar"
+    },
+    {
+      "rfilename": "images/Eastern_Phoebe.tar"
+    },
+    {
+      "rfilename": "images/Eastern_Screech_Owl.tar"
+    },
+    {
+      "rfilename": "images/Eastern_Towhee.tar"
+    },
+    {
+      "rfilename": "images/Eastern_Wood_Pewee.tar"
+    },
+    {
+      "rfilename": "images/Elegant_Trogon.tar"
+    },
+    {
+      "rfilename": "images/Elf_Owl.tar"
+    },
+    {
+      "rfilename": "images/Eurasian_Collared_Dove.tar"
+    },
+    {
+      "rfilename": "images/Eurasian_Wigeon.tar"
+    },
+    {
+      "rfilename": "images/European_Starling.tar"
+    },
+    {
+      "rfilename": "images/Evening_Grosbeak.tar"
+    },
+    {
+      "rfilename": "images/Ferruginous_Hawk.tar"
+    },
+    {
+      "rfilename": "images/Ferruginous_Pygmy_Owl.tar"
+    },
+    {
+      "rfilename": "images/Field_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Fish_Crow.tar"
+    },
+    {
+      "rfilename": "images/Florida_Scrub_Jay.tar"
+    },
+    {
+      "rfilename": "images/Forsters_Tern.tar"
+    },
+    {
+      "rfilename": "images/Fox_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Franklins_Gull.tar"
+    },
+    {
+      "rfilename": "images/Fulvous_Whistling_Duck.tar"
+    },
+    {
+      "rfilename": "images/Gadwall.tar"
+    },
+    {
+      "rfilename": "images/Gambels_Quail.tar"
+    },
+    {
+      "rfilename": "images/Gila_Woodpecker.tar"
+    },
+    {
+      "rfilename": "images/Glaucous_Gull.tar"
+    },
+    {
+      "rfilename": "images/Glaucous_winged_Gull.tar"
+    },
+    {
+      "rfilename": "images/Glossy_Ibis.tar"
+    },
+    {
+      "rfilename": "images/Golden_Eagle.tar"
+    },
+    {
+      "rfilename": "images/Golden_crowned_Kinglet.tar"
+    },
+    {
+      "rfilename": "images/Golden_crowned_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Golden_fronted_Woodpecker.tar"
+    },
+    {
+      "rfilename": "images/Golden_winged_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Grasshopper_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Gray_Catbird.tar"
+    },
+    {
+      "rfilename": "images/Gray_Flycatcher.tar"
+    },
+    {
+      "rfilename": "images/Gray_Jay.tar"
+    },
+    {
+      "rfilename": "images/Gray_Kingbird.tar"
+    },
+    {
+      "rfilename": "images/Gray_cheeked_Thrush.tar"
+    },
+    {
+      "rfilename": "images/Gray_crowned_Rosy_Finch.tar"
+    },
+    {
+      "rfilename": "images/Great_Black_backed_Gull.tar"
+    },
+    {
+      "rfilename": "images/Great_Blue_Heron.tar"
+    },
+    {
+      "rfilename": "images/Great_Cormorant.tar"
+    },
+    {
+      "rfilename": "images/Great_Crested_Flycatcher.tar"
+    },
+    {
+      "rfilename": "images/Great_Egret.tar"
+    },
+    {
+      "rfilename": "images/Great_Gray_Owl.tar"
+    },
+    {
+      "rfilename": "images/Great_Horned_Owl.tar"
+    },
+    {
+      "rfilename": "images/Great_Kiskadee.tar"
+    },
+    {
+      "rfilename": "images/Great_tailed_Grackle.tar"
+    },
+    {
+      "rfilename": "images/Greater_Prairie_Chicken.tar"
+    },
+    {
+      "rfilename": "images/Greater_Roadrunner.tar"
+    },
+    {
+      "rfilename": "images/Greater_Sage_Grouse.tar"
+    },
+    {
+      "rfilename": "images/Greater_Scaup.tar"
+    },
+    {
+      "rfilename": "images/Greater_White_fronted_Goose.tar"
+    },
+    {
+      "rfilename": "images/Greater_Yellowlegs.tar"
+    },
+    {
+      "rfilename": "images/Green_Jay.tar"
+    },
+    {
+      "rfilename": "images/Green_tailed_Towhee.tar"
+    },
+    {
+      "rfilename": "images/Green_winged_Teal.tar"
+    },
+    {
+      "rfilename": "images/Groove_billed_Ani.tar"
+    },
+    {
+      "rfilename": "images/Gull_billed_Tern.tar"
+    },
+    {
+      "rfilename": "images/Hairy_Woodpecker.tar"
+    },
+    {
+      "rfilename": "images/Hammonds_Flycatcher.tar"
+    },
+    {
+      "rfilename": "images/Harlequin_Duck.tar"
+    },
+    {
+      "rfilename": "images/Harriss_Hawk.tar"
+    },
+    {
+      "rfilename": "images/Harriss_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Heermanns_Gull.tar"
+    },
+    {
+      "rfilename": "images/Henslows_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Hepatic_Tanager.tar"
+    },
+    {
+      "rfilename": "images/Hermit_Thrush.tar"
+    },
+    {
+      "rfilename": "images/Herring_Gull.tar"
+    },
+    {
+      "rfilename": "images/Hoary_Redpoll.tar"
+    },
+    {
+      "rfilename": "images/Hooded_Merganser.tar"
+    },
+    {
+      "rfilename": "images/Hooded_Oriole.tar"
+    },
+    {
+      "rfilename": "images/Hooded_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Horned_Grebe.tar"
+    },
+    {
+      "rfilename": "images/Horned_Lark.tar"
+    },
+    {
+      "rfilename": "images/House_Finch.tar"
+    },
+    {
+      "rfilename": "images/House_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/House_Wren.tar"
+    },
+    {
+      "rfilename": "images/Huttons_Vireo.tar"
+    },
+    {
+      "rfilename": "images/Iceland_Gull.tar"
+    },
+    {
+      "rfilename": "images/Inca_Dove.tar"
+    },
+    {
+      "rfilename": "images/Indigo_Bunting.tar"
+    },
+    {
+      "rfilename": "images/Killdeer.tar"
+    },
+    {
+      "rfilename": "images/King_Rail.tar"
+    },
+    {
+      "rfilename": "images/Ladder_backed_Woodpecker.tar"
+    },
+    {
+      "rfilename": "images/Lapland_Longspur.tar"
+    },
+    {
+      "rfilename": "images/Lark_Bunting.tar"
+    },
+    {
+      "rfilename": "images/Lark_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Laughing_Gull.tar"
+    },
+    {
+      "rfilename": "images/Lazuli_Bunting.tar"
+    },
+    {
+      "rfilename": "images/Le_Contes_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Least_Bittern.tar"
+    },
+    {
+      "rfilename": "images/Least_Flycatcher.tar"
+    },
+    {
+      "rfilename": "images/Least_Grebe.tar"
+    },
+    {
+      "rfilename": "images/Least_Sandpiper.tar"
+    },
+    {
+      "rfilename": "images/Least_Tern.tar"
+    },
+    {
+      "rfilename": "images/Lesser_Goldfinch.tar"
+    },
+    {
+      "rfilename": "images/Lesser_Nighthawk.tar"
+    },
+    {
+      "rfilename": "images/Lesser_Scaup.tar"
+    },
+    {
+      "rfilename": "images/Lesser_Yellowlegs.tar"
+    },
+    {
+      "rfilename": "images/Lewiss_Woodpecker.tar"
+    },
+    {
+      "rfilename": "images/Limpkin.tar"
+    },
+    {
+      "rfilename": "images/Lincolns_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Little_Blue_Heron.tar"
+    },
+    {
+      "rfilename": "images/Loggerhead_Shrike.tar"
+    },
+    {
+      "rfilename": "images/Long_billed_Curlew.tar"
+    },
+    {
+      "rfilename": "images/Long_billed_Dowitcher.tar"
+    },
+    {
+      "rfilename": "images/Long_billed_Thrasher.tar"
+    },
+    {
+      "rfilename": "images/Long_eared_Owl.tar"
+    },
+    {
+      "rfilename": "images/Long_tailed_Duck.tar"
+    },
+    {
+      "rfilename": "images/Louisiana_Waterthrush.tar"
+    },
+    {
+      "rfilename": "images/Magnificent_Frigatebird.tar"
+    },
+    {
+      "rfilename": "images/Magnolia_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Mallard.tar"
+    },
+    {
+      "rfilename": "images/Marbled_Godwit.tar"
+    },
+    {
+      "rfilename": "images/Marsh_Wren.tar"
+    },
+    {
+      "rfilename": "images/Merlin.tar"
+    },
+    {
+      "rfilename": "images/Mew_Gull.tar"
+    },
+    {
+      "rfilename": "images/Mexican_Jay.tar"
+    },
+    {
+      "rfilename": "images/Mississippi_Kite.tar"
+    },
+    {
+      "rfilename": "images/Monk_Parakeet.tar"
+    },
+    {
+      "rfilename": "images/Mottled_Duck.tar"
+    },
+    {
+      "rfilename": "images/Mountain_Bluebird.tar"
+    },
+    {
+      "rfilename": "images/Mountain_Chickadee.tar"
+    },
+    {
+      "rfilename": "images/Mountain_Plover.tar"
+    },
+    {
+      "rfilename": "images/Mourning_Dove.tar"
+    },
+    {
+      "rfilename": "images/Mourning_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Muscovy_Duck.tar"
+    },
+    {
+      "rfilename": "images/Mute_Swan.tar"
+    },
+    {
+      "rfilename": "images/Nashville_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Nelsons_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Neotropic_Cormorant.tar"
+    },
+    {
+      "rfilename": "images/Northern_Bobwhite.tar"
+    },
+    {
+      "rfilename": "images/Northern_Cardinal.tar"
+    },
+    {
+      "rfilename": "images/Northern_Flicker.tar"
+    },
+    {
+      "rfilename": "images/Northern_Gannet.tar"
+    },
+    {
+      "rfilename": "images/Northern_Goshawk.tar"
+    },
+    {
+      "rfilename": "images/Northern_Harrier.tar"
+    },
+    {
+      "rfilename": "images/Northern_Hawk_Owl.tar"
+    },
+    {
+      "rfilename": "images/Northern_Mockingbird.tar"
+    },
+    {
+      "rfilename": "images/Northern_Parula.tar"
+    },
+    {
+      "rfilename": "images/Northern_Pintail.tar"
+    },
+    {
+      "rfilename": "images/Northern_Rough_winged_Swallow.tar"
+    },
+    {
+      "rfilename": "images/Northern_Saw_whet_Owl.tar"
+    },
+    {
+      "rfilename": "images/Northern_Shrike.tar"
+    },
+    {
+      "rfilename": "images/Northern_Waterthrush.tar"
+    },
+    {
+      "rfilename": "images/Nuttalls_Woodpecker.tar"
+    },
+    {
+      "rfilename": "images/Oak_Titmouse.tar"
+    },
+    {
+      "rfilename": "images/Olive_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Olive_sided_Flycatcher.tar"
+    },
+    {
+      "rfilename": "images/Orange_crowned_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Orchard_Oriole.tar"
+    },
+    {
+      "rfilename": "images/Osprey.tar"
+    },
+    {
+      "rfilename": "images/Ovenbird.tar"
+    },
+    {
+      "rfilename": "images/Pacific_Golden_Plover.tar"
+    },
+    {
+      "rfilename": "images/Pacific_Loon.tar"
+    },
+    {
+      "rfilename": "images/Pacific_Wren.tar"
+    },
+    {
+      "rfilename": "images/Pacific_slope_Flycatcher.tar"
+    },
+    {
+      "rfilename": "images/Painted_Bunting.tar"
+    },
+    {
+      "rfilename": "images/Painted_Redstart.tar"
+    },
+    {
+      "rfilename": "images/Palm_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Pectoral_Sandpiper.tar"
+    },
+    {
+      "rfilename": "images/Peregrine_Falcon.tar"
+    },
+    {
+      "rfilename": "images/Phainopepla.tar"
+    },
+    {
+      "rfilename": "images/Philadelphia_Vireo.tar"
+    },
+    {
+      "rfilename": "images/Pied_billed_Grebe.tar"
+    },
+    {
+      "rfilename": "images/Pigeon_Guillemot.tar"
+    },
+    {
+      "rfilename": "images/Pileated_Woodpecker.tar"
+    },
+    {
+      "rfilename": "images/Pine_Grosbeak.tar"
+    },
+    {
+      "rfilename": "images/Pine_Siskin.tar"
+    },
+    {
+      "rfilename": "images/Pine_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Piping_Plover.tar"
+    },
+    {
+      "rfilename": "images/Plumbeous_Vireo.tar"
+    },
+    {
+      "rfilename": "images/Prairie_Falcon.tar"
+    },
+    {
+      "rfilename": "images/Prairie_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Prothonotary_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Purple_Finch.tar"
+    },
+    {
+      "rfilename": "images/Purple_Gallinule.tar"
+    },
+    {
+      "rfilename": "images/Purple_Martin.tar"
+    },
+    {
+      "rfilename": "images/Purple_Sandpiper.tar"
+    },
+    {
+      "rfilename": "images/Pygmy_Nuthatch.tar"
+    },
+    {
+      "rfilename": "images/Pyrrhuloxia.tar"
+    },
+    {
+      "rfilename": "images/Red_Crossbill.tar"
+    },
+    {
+      "rfilename": "images/Red_Knot.tar"
+    },
+    {
+      "rfilename": "images/Red_Phalarope.tar"
+    },
+    {
+      "rfilename": "images/Red_bellied_Woodpecker.tar"
+    },
+    {
+      "rfilename": "images/Red_breasted_Merganser.tar"
+    },
+    {
+      "rfilename": "images/Red_breasted_Nuthatch.tar"
+    },
+    {
+      "rfilename": "images/Red_breasted_Sapsucker.tar"
+    },
+    {
+      "rfilename": "images/Red_cockaded_Woodpecker.tar"
+    },
+    {
+      "rfilename": "images/Red_eyed_Vireo.tar"
+    },
+    {
+      "rfilename": "images/Red_headed_Woodpecker.tar"
+    },
+    {
+      "rfilename": "images/Red_naped_Sapsucker.tar"
+    },
+    {
+      "rfilename": "images/Red_necked_Grebe.tar"
+    },
+    {
+      "rfilename": "images/Red_necked_Phalarope.tar"
+    },
+    {
+      "rfilename": "images/Red_shouldered_Hawk.tar"
+    },
+    {
+      "rfilename": "images/Red_tailed_Hawk.tar"
+    },
+    {
+      "rfilename": "images/Red_throated_Loon.tar"
+    },
+    {
+      "rfilename": "images/Red_winged_Blackbird.tar"
+    },
+    {
+      "rfilename": "images/Reddish_Egret.tar"
+    },
+    {
+      "rfilename": "images/Redhead.tar"
+    },
+    {
+      "rfilename": "images/Ring_billed_Gull.tar"
+    },
+    {
+      "rfilename": "images/Ring_necked_Duck.tar"
+    },
+    {
+      "rfilename": "images/Ring_necked_Pheasant.tar"
+    },
+    {
+      "rfilename": "images/Rock_Pigeon.tar"
+    },
+    {
+      "rfilename": "images/Rock_Ptarmigan.tar"
+    },
+    {
+      "rfilename": "images/Rock_Sandpiper.tar"
+    },
+    {
+      "rfilename": "images/Rock_Wren.tar"
+    },
+    {
+      "rfilename": "images/Rose_breasted_Grosbeak.tar"
+    },
+    {
+      "rfilename": "images/Roseate_Tern.tar"
+    },
+    {
+      "rfilename": "images/Rosss_Goose.tar"
+    },
+    {
+      "rfilename": "images/Rough_legged_Hawk.tar"
+    },
+    {
+      "rfilename": "images/Royal_Tern.tar"
+    },
+    {
+      "rfilename": "images/Ruby_crowned_Kinglet.tar"
+    },
+    {
+      "rfilename": "images/Ruby_throated_Hummingbird.tar"
+    },
+    {
+      "rfilename": "images/Ruddy_Duck.tar"
+    },
+    {
+      "rfilename": "images/Ruddy_Turnstone.tar"
+    },
+    {
+      "rfilename": "images/Ruffed_Grouse.tar"
+    },
+    {
+      "rfilename": "images/Rufous_Hummingbird.tar"
+    },
+    {
+      "rfilename": "images/Rufous_crowned_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Rusty_Blackbird.tar"
+    },
+    {
+      "rfilename": "images/Sage_Thrasher.tar"
+    },
+    {
+      "rfilename": "images/Saltmarsh_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Sanderling.tar"
+    },
+    {
+      "rfilename": "images/Sandhill_Crane.tar"
+    },
+    {
+      "rfilename": "images/Sandwich_Tern.tar"
+    },
+    {
+      "rfilename": "images/Says_Phoebe.tar"
+    },
+    {
+      "rfilename": "images/Scaled_Quail.tar"
+    },
+    {
+      "rfilename": "images/Scarlet_Tanager.tar"
+    },
+    {
+      "rfilename": "images/Scissor_tailed_Flycatcher.tar"
+    },
+    {
+      "rfilename": "images/Scotts_Oriole.tar"
+    },
+    {
+      "rfilename": "images/Seaside_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Sedge_Wren.tar"
+    },
+    {
+      "rfilename": "images/Semipalmated_Plover.tar"
+    },
+    {
+      "rfilename": "images/Semipalmated_Sandpiper.tar"
+    },
+    {
+      "rfilename": "images/Sharp_shinned_Hawk.tar"
+    },
+    {
+      "rfilename": "images/Sharp_tailed_Grouse.tar"
+    },
+    {
+      "rfilename": "images/Short_billed_Dowitcher.tar"
+    },
+    {
+      "rfilename": "images/Short_eared_Owl.tar"
+    },
+    {
+      "rfilename": "images/Snail_Kite.tar"
+    },
+    {
+      "rfilename": "images/Snow_Bunting.tar"
+    },
+    {
+      "rfilename": "images/Snow_Goose.tar"
+    },
+    {
+      "rfilename": "images/Snowy_Egret.tar"
+    },
+    {
+      "rfilename": "images/Snowy_Owl.tar"
+    },
+    {
+      "rfilename": "images/Snowy_Plover.tar"
+    },
+    {
+      "rfilename": "images/Solitary_Sandpiper.tar"
+    },
+    {
+      "rfilename": "images/Song_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Sooty_Grouse.tar"
+    },
+    {
+      "rfilename": "images/Sora.tar"
+    },
+    {
+      "rfilename": "images/Spotted_Owl.tar"
+    },
+    {
+      "rfilename": "images/Spotted_Sandpiper.tar"
+    },
+    {
+      "rfilename": "images/Spotted_Towhee.tar"
+    },
+    {
+      "rfilename": "images/Spruce_Grouse.tar"
+    },
+    {
+      "rfilename": "images/Stellers_Jay.tar"
+    },
+    {
+      "rfilename": "images/Stilt_Sandpiper.tar"
+    },
+    {
+      "rfilename": "images/Summer_Tanager.tar"
+    },
+    {
+      "rfilename": "images/Surf_Scoter.tar"
+    },
+    {
+      "rfilename": "images/Surfbird.tar"
+    },
+    {
+      "rfilename": "images/Swainsons_Hawk.tar"
+    },
+    {
+      "rfilename": "images/Swainsons_Thrush.tar"
+    },
+    {
+      "rfilename": "images/Swallow_tailed_Kite.tar"
+    },
+    {
+      "rfilename": "images/Swamp_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Tennessee_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Thayers_Gull.tar"
+    },
+    {
+      "rfilename": "images/Townsends_Solitaire.tar"
+    },
+    {
+      "rfilename": "images/Townsends_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Tree_Swallow.tar"
+    },
+    {
+      "rfilename": "images/Tricolored_Heron.tar"
+    },
+    {
+      "rfilename": "images/Tropical_Kingbird.tar"
+    },
+    {
+      "rfilename": "images/Trumpeter_Swan.tar"
+    },
+    {
+      "rfilename": "images/Tufted_Titmouse.tar"
+    },
+    {
+      "rfilename": "images/Tundra_Swan.tar"
+    },
+    {
+      "rfilename": "images/Turkey_Vulture.tar"
+    },
+    {
+      "rfilename": "images/Upland_Sandpiper.tar"
+    },
+    {
+      "rfilename": "images/Varied_Thrush.tar"
+    },
+    {
+      "rfilename": "images/Veery.tar"
+    },
+    {
+      "rfilename": "images/Verdin.tar"
+    },
+    {
+      "rfilename": "images/Vermilion_Flycatcher.tar"
+    },
+    {
+      "rfilename": "images/Vesper_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/Violet_green_Swallow.tar"
+    },
+    {
+      "rfilename": "images/Virginia_Rail.tar"
+    },
+    {
+      "rfilename": "images/Wandering_Tattler.tar"
+    },
+    {
+      "rfilename": "images/Warbling_Vireo.tar"
+    },
+    {
+      "rfilename": "images/Western_Bluebird.tar"
+    },
+    {
+      "rfilename": "images/Western_Grebe.tar"
+    },
+    {
+      "rfilename": "images/Western_Gull.tar"
+    },
+    {
+      "rfilename": "images/Western_Kingbird.tar"
+    },
+    {
+      "rfilename": "images/Western_Meadowlark.tar"
+    },
+    {
+      "rfilename": "images/Western_Sandpiper.tar"
+    },
+    {
+      "rfilename": "images/Western_Screech_Owl.tar"
+    },
+    {
+      "rfilename": "images/Western_Scrub_Jay.tar"
+    },
+    {
+      "rfilename": "images/Western_Tanager.tar"
+    },
+    {
+      "rfilename": "images/Western_Wood_Pewee.tar"
+    },
+    {
+      "rfilename": "images/Whimbrel.tar"
+    },
+    {
+      "rfilename": "images/White_Ibis.tar"
+    },
+    {
+      "rfilename": "images/White_breasted_Nuthatch.tar"
+    },
+    {
+      "rfilename": "images/White_crowned_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/White_eyed_Vireo.tar"
+    },
+    {
+      "rfilename": "images/White_faced_Ibis.tar"
+    },
+    {
+      "rfilename": "images/White_headed_Woodpecker.tar"
+    },
+    {
+      "rfilename": "images/White_rumped_Sandpiper.tar"
+    },
+    {
+      "rfilename": "images/White_tailed_Hawk.tar"
+    },
+    {
+      "rfilename": "images/White_tailed_Kite.tar"
+    },
+    {
+      "rfilename": "images/White_tailed_Ptarmigan.tar"
+    },
+    {
+      "rfilename": "images/White_throated_Sparrow.tar"
+    },
+    {
+      "rfilename": "images/White_throated_Swift.tar"
+    },
+    {
+      "rfilename": "images/White_winged_Crossbill.tar"
+    },
+    {
+      "rfilename": "images/White_winged_Dove.tar"
+    },
+    {
+      "rfilename": "images/White_winged_Scoter.tar"
+    },
+    {
+      "rfilename": "images/Wild_Turkey.tar"
+    },
+    {
+      "rfilename": "images/Willet.tar"
+    },
+    {
+      "rfilename": "images/Williamsons_Sapsucker.tar"
+    },
+    {
+      "rfilename": "images/Willow_Flycatcher.tar"
+    },
+    {
+      "rfilename": "images/Willow_Ptarmigan.tar"
+    },
+    {
+      "rfilename": "images/Wilsons_Phalarope.tar"
+    },
+    {
+      "rfilename": "images/Wilsons_Plover.tar"
+    },
+    {
+      "rfilename": "images/Wilsons_Snipe.tar"
+    },
+    {
+      "rfilename": "images/Wilsons_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Winter_Wren.tar"
+    },
+    {
+      "rfilename": "images/Wood_Stork.tar"
+    },
+    {
+      "rfilename": "images/Wood_Thrush.tar"
+    },
+    {
+      "rfilename": "images/Worm_eating_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Wrentit.tar"
+    },
+    {
+      "rfilename": "images/Yellow_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Yellow_bellied_Flycatcher.tar"
+    },
+    {
+      "rfilename": "images/Yellow_bellied_Sapsucker.tar"
+    },
+    {
+      "rfilename": "images/Yellow_billed_Cuckoo.tar"
+    },
+    {
+      "rfilename": "images/Yellow_billed_Magpie.tar"
+    },
+    {
+      "rfilename": "images/Yellow_breasted_Chat.tar"
+    },
+    {
+      "rfilename": "images/Yellow_crowned_Night_Heron.tar"
+    },
+    {
+      "rfilename": "images/Yellow_eyed_Junco.tar"
+    },
+    {
+      "rfilename": "images/Yellow_headed_Blackbird.tar"
+    },
+    {
+      "rfilename": "images/Yellow_rumped_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Yellow_throated_Vireo.tar"
+    },
+    {
+      "rfilename": "images/Yellow_throated_Warbler.tar"
+    },
+    {
+      "rfilename": "images/Zone_tailed_Hawk.tar"
+    },
+    {
+      "rfilename": "test_images.txt"
+    }
+  ],
+  "createdAt": "2022-06-30T13:39:13.000Z",
+  "usedStorage": 70156672206
+}

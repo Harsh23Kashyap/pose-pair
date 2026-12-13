@@ -1,0 +1,29 @@
+{
+  "paper": "Birdsnap CVPR2014",
+  "pages": 8,
+  "extracted_physical_lines": 525,
+  "full_read_ranges": [
+    [
+      1,
+      180
+    ],
+    [
+      181,
+      360
+    ],
+    [
+      361,
+      525
+    ]
+  ],
+  "scope": "all main text, equations, table, figure captions and references; figures pending separate visual inspection",
+  "converter_failure": "Reader .venv/bin/python3 absent; used installed pdftotext -layout successfully",
+  "supporting_references": "Berg and Belhumeur ICCV2013 field-mark method pending full read",
+  "supporting_reference_status": {
+    "file": "sources/fieldmarks.pdf",
+    "pages": 8,
+    "extracted_physical_lines": 986,
+    "read_status": "incomplete",
+    "problem": "First1-245textwindow truncated by garbled embedded figure-font text. Do not count complete; visual figure inspection or cleaner author extraction needed."
+  }
+}
