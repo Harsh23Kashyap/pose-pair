@@ -1,0 +1,12 @@
+{
+  "files": {
+    "PROTOCOL.md": "0b5ba98a6e38be15df3272289ae8c50eb36b901d97b031e7f5271ce70b7efbf7",
+    "INPUT_FREEZE.json": "cb26316a5aabfeef4ddacf428bffcb590a7d837548a41850ebfce2a4613b5549",
+    "analysis/check_study.py": "7844123cee7338f14b18ed254cd996a1dbc536a847784212b324a2ab3b05e99a",
+    "analysis/kernel.py": "50843de58be0cb92192467d24925971435881e99049ef810835a45db54c97e0c",
+    "analysis/preflight.py": "eb62209e876e3faa29e1daffc336ae6e2540dfe6ba7e52639fdc1c78b4a7eab5",
+    "analysis/prepare_cases.py": "25428dd7e4ec2bba5dde8dad14dacf2d0b81ed9444f8916b5504d9478b2bcde8",
+    "analysis/run_study.py": "15255aa131b61e1ced11002acef0d7e90425ea37a4b029a11b55ca7025be593b"
+  },
+  "gate": "committed before first cohort method execution; preflight used authored geometry only"
+}
