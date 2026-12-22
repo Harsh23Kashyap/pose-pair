@@ -433,6 +433,9 @@ matchMedia("(prefers-reduced-motion: reduce)").addEventListener(
   },
 );
 $("#notes").onclick = () => {
+  if (!payload) return;
+  stop();
+  draw();
   $("#note-key").textContent = key();
   $("#note-text").value = notes[key()] || "";
   $("#note-dialog").showModal();
@@ -447,6 +450,8 @@ $("#save").onclick = () => {
   }
 };
 $("#export").onclick = () => {
+  if (!payload) return;
+  stop();
   const data = {
     project: "Pose Pair",
     scope: study.scope,

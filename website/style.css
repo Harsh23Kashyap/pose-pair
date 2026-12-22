@@ -547,3 +547,22 @@ textarea {
     padding-top: 1rem;
   }
 }
+
+body {
+  --diagram-scale: 1;
+}
+body.large {
+  --diagram-scale: 1.25;
+}
+#geometry-panel {
+  overflow: auto;
+}
+#geometry {
+  min-width: calc(900px * var(--diagram-scale));
+  overflow: hidden;
+}
+@media (max-width: 600px) {
+  #geometry {
+    min-width: calc(450px * var(--diagram-scale));
+  }
+}

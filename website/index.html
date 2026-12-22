@@ -8,6 +8,7 @@
       content="Inspect robust pose alignment on real Birdsnap landmark annotations, with saved results and honest controls."
     />
     <title>Pose Pair — a landmark review desk</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%274%27 fill=%27%23894520%27/%3E%3Cpath d=%27M8 23V9h7a5 5 0 0 1 0 10H8%27 fill=%27none%27 stroke=%27%23fffaf2%27 stroke-width=%273%27/%3E%3C/svg%3E" />
     <link rel="stylesheet" href="style.css" />
     <script src="app.js" defer></script>
   </head>
@@ -105,7 +106,12 @@
                 ><button id="next">Next stage</button>
               </div>
             </div>
-            <figure>
+            <figure
+              id="geometry-panel"
+              tabindex="0"
+              role="region"
+              aria-label="Recorded geometry, scroll horizontally when needed"
+            >
               <svg
                 id="geometry"
                 viewBox="0 0 900 420"
@@ -220,7 +226,13 @@
             2,189 complete files byte for byte. No parameters were tuned after
             scoring.
           </p>
-          <div id="totals" class="table-wrap"></div>
+          <div
+            id="totals"
+            tabindex="0"
+            role="region"
+            aria-label="Cohort results, scroll horizontally"
+            class="table-wrap"
+          ></div>
         </details>
         <details>
           <summary>Where this extends the papers</summary>
