@@ -4,20 +4,20 @@
 
 A bounded study of exemplar pose alignment inspired by Peter Belhumeur’s work with Thomas Berg. The desk compares recorded fits of real Birdsnap part annotations, under predefined coordinate-error stresses. It does not identify birds from photographs.
 
-The trimmed candidate helped against ordinary fitting under authored errors, but did not beat the fixed Huber control on mean held-out error. Its clean-case mean error was worse. The registered primary difference is +0.00022003, with a species-cluster95%interval from−0.00130406to+0.00197293. Lower error is better.
+The trimmed candidate helped against ordinary fitting under authored errors, but did not beat the fixed Huber control on mean held-out error. Its clean-case mean error was worse. The registered primary difference is +0.00022003, with a species-cluster 95% interval from −0.00130406 to +0.00197293. Lower error is better.
 
 ## What was run
 
-- 2,188 same-species test/exemplar pairs across499species;255officialtestqueries excluded by a predefined part-availability rule.
+- 2,188 same-species test/exemplar pairs across 499 species. The study excluded 255 official test queries by a predefined part-availability rule.
 - Two parts withheld from every fit; three matched coordinate-error conditions and three fixed methods.
-- Independent scalar normal-equation reconstruction of19,692method-conditionrecords and247,029two-point hypotheses.
-- Fresh execution with2,189complete output files byte-identical to the first run.
+- Independent scalar normal-equation reconstruction of 19,692 method and condition records and 247,029 two-point hypotheses.
+- Fresh execution with 2,189 complete output files byte-identical to the first run.
 
 Errors are authored shifts, not observed detector mistakes. These results do not establish classifier accuracy, better field-mark explanations, human learning benefits or production speed. No photographs, trained POOF features or ecological priors were used.
 
 ## Reproduce
 
-Python3.12or later; standard library only. Run from this directory:
+Use Python 3.12 or later. The scripts use the standard library. Run from this directory:
 
 ```sh
 python3 analysis/preflight.py
