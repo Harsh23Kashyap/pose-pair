@@ -456,9 +456,23 @@ textarea {
   header {
     padding-inline: 1rem;
   }
+  .brand {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
   .filters {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
+  }
+  .filters > label,
+  .filters select {
+    min-width: 0;
+  }
+  .filters > label {
+    overflow: clip;
+  }
+  .filters select:focus-visible {
+    outline-offset: -4px;
   }
   .section-heading,
   .context {
@@ -466,8 +480,16 @@ textarea {
     flex-direction: column;
   }
   .readout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
+  }
+  .readout strong,
+  .primary strong {
+    font-size: 1.25rem;
+    overflow-wrap: anywhere;
+  }
+  .figure-head > div {
+    flex-wrap: wrap;
   }
   .bar-row {
     grid-template-columns: 1fr 4.5rem;
@@ -475,6 +497,10 @@ textarea {
   }
   .bar-row > span {
     grid-column: 1/-1;
+  }
+  h2 {
+    font-size: 1.5rem;
+    overflow-wrap: anywhere;
   }
   .intro {
     padding-top: 2rem;
